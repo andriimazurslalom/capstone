@@ -1,7 +1,11 @@
 name: Run Tests
 
 on:
-  workflow_dispatch: 
+  workflow_dispatch:
+  push:
+    branches:
+      - '**'  # Run on all branches
+  pull_request: 
 
 jobs:
   test:
